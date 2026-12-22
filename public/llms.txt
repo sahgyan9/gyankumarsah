@@ -42,7 +42,7 @@
 - Oberleaf (Sep 2026 to present, solo, MIT licence): a free LaTeX editor that compiles on the user's own computer and explains errors in plain English. https://github.com/sahgyan9/Oberleaf
 - Friendly Learning SRMAP (Dec 2024 to present, founder, mostly solo): a campus website for finding mentors and looking up faculty research. Still small: 27 registered accounts and 4 verified mentors. https://friendly-learning-srmap.vercel.app
 - Quantum Ascent (Jul to Aug 2026, solo): a free six-step course from a single qubit to the QAOA algorithm, with a simulator in the browser. https://quantum-ascent-77617.web.app
-- NEPSE Portfolio Insight (Jul to Nov 2026, solo): a private portfolio tracker for Nepal Stock Exchange investors. He pre-registered a test of its stock-ranking score; the score did not beat a matched benchmark, and he reports it that way. https://github.com/sahgyan9/NEPSE-Portfolio-Insight
+- NEPSE Portfolio Insight (Jul to Nov 2026, solo): a private portfolio tracker for Nepal Stock Exchange investors. He pre-registered a test of its stock-ranking score; the score did not beat a matched benchmark, and he reports it that way. https://github.com/sahgyan9/NEPSE-Insight
 - Quantum Double Shield Protocol (Aug 2025, team): BB84 key distribution with a quantum random number generator in Qiskit. Built for the Amaravati Quantum Valley Hackathon. https://qdsp.lovable.app/
 - Nepali Village Calculator (2026): a loan-interest calculator in Nepali and English using Bikram Sambat dates. https://village-calculator.vercel.app
 - Email-to-calendar helper (May 2026): Google Apps Script with the Mistral API.
