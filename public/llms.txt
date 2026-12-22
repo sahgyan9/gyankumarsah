@@ -1,6 +1,6 @@
 # Gyan Kumar Sah
 
-> Physics student at SRM University-AP who builds lab instruments and the software that runs them. Looking for a six-month research internship in quantum hardware, January to June 2027, and later a PhD in quantum hardware. This file describes his work in plain words; technical details follow each item.
+> Physics student at SRM University-AP who builds lab instruments and the software that runs them. Available for full-time work after July 2027; later he wants a PhD in quantum hardware. This file describes his work in plain words; technical details follow each item.
 
 - Website: https://www.gyankumarsah.com.np/
 - Email: sahgyan9@gmail.com
@@ -18,8 +18,8 @@
 
 ## Research and lab work (SRM University-AP)
 
-- Temperature control for the lab's probe station (2026, Low Temperature Physics Lab, with Dr. Krishna Prasad Maity). The vacuum chamber used for measurements kept overshooting its target temperature. He found the controller setting that caused it and wrote the software that now runs the measurements unattended. Details: Janis ST-LN-500 probe station, Cryo-con 22C controller, Wayne Kerr impedance analyser; overshoot reduced from +4.08 K to +0.22 K over 297 to 450 K; works from 300 to 450 K at 10^-2 mbar (liquid-nitrogen cooling is planned, not running); automated impedance spectroscopy from 20 Hz to 10 MHz; an isolated relay cutoff at 470 K. Code: https://github.com/sahgyan9/Cryocon_22C_Temperature_Controller_Python-File
-- A light sensor from cadmium selenide and graphene quantum dots (CdSe:GQD photodetector; 2025 to 2026, Device Physics Lab; with Akshay Sampath and Nilja George, under Dr. Maity). Mixing the two materials made the sensor respond about ten times faster (rise time 200 ms to 20 ms). He built and automated the measurement setup. Details: responsivity 0.098 A/W, specific detectivity 1.5 x 10^11 Jones. A draft paper exists; it has not been submitted.
+- Temperature control for the lab's probe station (2026, Device Physics Lab, with Dr. Krishna Prasad Maity). The vacuum chamber used for measurements kept overshooting its target temperature. He found the controller setting that caused it and wrote the software that now runs the measurements unattended. Details: Janis ST-LN-500 probe station, Cryo-con 22C controller, Wayne Kerr impedance analyser; overshoot reduced from +4.08 K to +0.22 K over 297 to 450 K; works from 300 to 450 K at 10^-2 mbar (liquid-nitrogen cooling is planned, not running); automated impedance spectroscopy from 20 Hz to 10 MHz; separately, a 4-relay switch box (Arduino, relay module, BNC connectors, 3D-printed case) that powers the bench instruments on and off from the PC. Code: https://github.com/sahgyan9/Cryocon_22C_Temperature_Controller_Python-File
+- A light sensor from cadmium selenide and graphene quantum dots (CdSe:GQD photodetector; 2025 to 2026, Device Physics Lab; with Akshay Sampath and Nilja George, under Dr. Maity). Mixing the two materials made the sensor respond about ten times faster (rise time 200 ms to 20 ms). He built and automated the measurement setup. Details: responsivity 0.098 A/W, specific detectivity 4.7 x 10^10 Jones. A draft paper exists; it has not been submitted.
 - Magnetic field and photocurrent in chromium-doped CdSe (Jan to Apr 2026, Device Physics Lab, with Visitha Padilam), funded by the university's UG/PG SEED Grant. Data collected; no report yet.
 - PMN-PT dielectric study (Sep 2026, Device Physics Lab): how a ceramic stores charge from 300 to 460 K, measured with his automated setup.
 - MoS2 thin film (Sep to Nov 2026): XRD, XPS and UV spectroscopy reports on a film grown by chemical vapour deposition.
@@ -43,13 +43,12 @@
 - Friendly Learning SRMAP (Dec 2024 to present, founder, mostly solo): a campus website for finding mentors and looking up faculty research. Still small: 27 registered accounts and 4 verified mentors. https://friendly-learning-srmap.vercel.app
 - Quantum Ascent (Jul to Aug 2026, solo): a free six-step course from a single qubit to the QAOA algorithm, with a simulator in the browser. https://quantum-ascent-77617.web.app
 - NEPSE Portfolio Insight (Jul to Nov 2026, solo): a private portfolio tracker for Nepal Stock Exchange investors. He pre-registered a test of its stock-ranking score; the score did not beat a matched benchmark, and he reports it that way. https://github.com/sahgyan9/NEPSE-Portfolio-Insight
-- Quantum Double Shield Protocol (Aug 2025, team): BB84 key distribution with a quantum random number generator in Qiskit. Third place, Amaravati Quantum Valley Hackathon. https://qdsp.lovable.app/
+- Quantum Double Shield Protocol (Aug 2025, team): BB84 key distribution with a quantum random number generator in Qiskit. Built for the Amaravati Quantum Valley Hackathon. https://qdsp.lovable.app/
 - Nepali Village Calculator (2026): a loan-interest calculator in Nepali and English using Bikram Sambat dates. https://village-calculator.vercel.app
 - Email-to-calendar helper (May 2026): Google Apps Script with the Mistral API.
 
 ## Honours and training
 
-- QuantaRiSE Quantum Winter Fellowship (selected), QMD Hub, Plaksha University, 14 Dec 2026 to 14 Jan 2027.
 - UG/PG SEED Grant, SRM University-AP, 2026.
 - WISER Quantum Algorithm and Hands-on Training, full scholarship, Dec 2025 to Jun 2026.
 - Certificates: WISER Summer Program 2026 (Jul 2026); QWorld Quantum Computing and Programming (Jun 2026); OpenAI AI Foundations (Jun 2026); Quantiverse 2026, CDAC Noida (Feb 2026); Descriptor and Machine Learning for Materials, SRM University-AP (Feb 2026); The Art of Doing Electronics, Coursera (Nov 2025); Data Science with Python, Finlatics (Aug 2025); Quantum Computing Fundamentals, LinkedIn Learning (Jul 2024).

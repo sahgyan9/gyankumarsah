@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gyan Kumar Sah - Eager to Lead Quantum Technology</title>
-  <meta name="description" content="Gyan Kumar Sah is a physics student at SRM University-AP who builds lab instruments and the software that runs them. Looking for a six-month research internship in quantum hardware, January to June 2027." />
+  <meta name="description" content="Gyan Kumar Sah is a physics student at SRM University-AP who builds lab instruments and the software that runs them. Available for full-time work after July 2027." />
   <link rel="canonical" href="https://www.gyankumarsah.com.np/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,14 +19,14 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.gyankumarsah.com.np/" />
   <meta property="og:title" content="Gyan Kumar Sah - Eager to Lead Quantum Technology" />
-  <meta property="og:description" content="Gyan Kumar Sah is a physics student at SRM University-AP who builds lab instruments and the software that runs them. Looking for a six-month research internship in quantum hardware, January to June 2027." />
+  <meta property="og:description" content="Gyan Kumar Sah is a physics student at SRM University-AP who builds lab instruments and the software that runs them. Available for full-time work after July 2027." />
   <meta property="og:image" content="https://www.gyankumarsah.com.np/profile.jpeg" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://www.gyankumarsah.com.np/" />
   <meta name="twitter:title" content="Gyan Kumar Sah - Eager to Lead Quantum Technology" />
-  <meta name="twitter:description" content="Gyan Kumar Sah is a physics student at SRM University-AP who builds lab instruments and the software that runs them. Looking for a six-month research internship in quantum hardware, January to June 2027." />
+  <meta name="twitter:description" content="Gyan Kumar Sah is a physics student at SRM University-AP who builds lab instruments and the software that runs them. Available for full-time work after July 2027." />
   <meta name="twitter:image" content="https://www.gyankumarsah.com.np/profile.jpeg" />
 
   <!-- Structured Data: WebSite Schema (Google Site Name signals) -->
@@ -112,8 +112,7 @@
         <h1 class="hero-name">Gyan Kumar Sah<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;"> — Physics Student &amp; Quantum Hardware Researcher</span></h1>
 
         <p class="hero-sub">I am a physics student at SRM University-AP. I build lab instruments and the
-          software that runs them. I am looking for a six-month research internship in quantum hardware,
-          from January to June 2027.</p>
+          software that runs them. I am available for full-time work after July 2027.</p>
 
         <blockquote class="hero-quote">
           <span class="quote-text">"Believe in Power of Compounding"</span>
@@ -151,7 +150,7 @@
             <h3 class="acc-title">Keeping a lab chamber at the right temperature, and letting it measure on its own</h3>
             <div class="work-tags">
               <time class="acc-date">2026</time>
-              <span>Low Temperature Physics Lab · SRM University-AP</span>
+              <span>Device Physics Lab · SRM University-AP</span>
               <a href="work-gallery.html#cryogenic-setup" target="_blank" rel="noopener"
                 style="text-decoration: none;" onclick="event.stopPropagation()">
                 <span style="color: var(--accent); border-color: var(--accent); cursor: pointer;">View in Work Gallery ↗</span>
@@ -189,9 +188,11 @@
                 <li>The cause was in the manual. The controller's IGAIN setting is an integral time in seconds,
                   not a gain, so earlier tuning had gone the wrong way. A 30% heater-power cap also made the
                   target unreachable. Final settings: P = 40, I = 900 s, maximum power 70%.</li>
-                <li>Safety cutoff: an Arduino with an optically isolated 4-channel relay board cuts the heater
-                  at 470 K. Outputs are set to the safe state before they are enabled, so no relay clicks when
-                  the board starts.</li>
+                <li>Relay switch box: an Arduino, a 4-relay module and BNC connectors, wired so the PC can power
+                  four instruments (temperature controller, SMU, lock-in amplifier, impedance analyser) on and off
+                  when needed. The relay board is optically isolated, and outputs are set to the safe state before
+                  they are enabled, so no relay clicks when the box starts. I modelled it in Fusion 360 and
+                  3D-printed the case.</li>
               </ul>
               <figure class="acc-figure">
                 <img src="work/overshoot-before-after.webp" width="1200" height="1011" loading="lazy"
@@ -201,7 +202,7 @@
               <figure class="acc-figure">
                 <img src="work/relay-cutoff-board.webp" width="1200" height="498" loading="lazy"
                   alt="CAD drawing of a small box holding an Arduino Uno and a four-channel relay board, with connectors on the side">
-                <figcaption>The relay cutoff board in its 3D-printed case (CAD model).</figcaption>
+                <figcaption>The relay switch box in its 3D-printed case (CAD model).</figcaption>
               </figure>
               <div class="work-tags">
                 <span>Python</span><span>LabVIEW</span><span>PID</span><span>Vacuum</span><span>CNC</span><span>Arduino</span>
@@ -368,7 +369,8 @@
                 <li>Temperature-dependent dielectric spectroscopy: 20 Hz to 10 MHz at 100 mV, 300 to 460 K, on
                   the probe station. Heating and cooling runs in air and in vacuum.</li>
                 <li>Real permittivity computed from the sample geometry (0.30 mm thick, 6 mm<sup>2</sup>).</li>
-                <li>Result: permittivity peaks near 460 K, with a maximum of about 877 at 1 kHz.</li>
+                <li>Result: at 1 kHz the permittivity rose from about 575 at 300 K to 877 at 460 K, the highest
+                  temperature measured, and was still rising there.</li>
                 <li>Earlier, with Visitha Padilam, I modelled equivalent circuits in ZView (Apr 2026).</li>
               </ul>
             </details>
@@ -807,7 +809,7 @@
               split very large numbers into their factors. A large enough quantum computer could. Our team set
               out to show a way of sharing a secret key that stays safe: anyone who listens in disturbs the
               signal, and can be detected.</p>
-            <p>We built it at the Amaravati Quantum Valley Hackathon, where it placed third.</p>
+            <p>We built it at the Amaravati Quantum Valley Hackathon.</p>
             <details class="acc-tech">
               <summary>Technical details</summary>
               <ul class="acc-achievements">
@@ -1004,10 +1006,8 @@
       </div>
 
       <ul class="honours-list">
-        <li><span>QuantaRiSE Quantum Winter Fellowship (selected). QMD Hub, Plaksha University</span><time>14 Dec 2026 – 14 Jan 2027</time></li>
         <li><span>UG/PG SEED Grant, SRM University-AP, for the chromium-doped cadmium selenide study</span><time>2026</time></li>
         <li><span>WISER Quantum Algorithm and Hands-on Training, on a full scholarship</span><time>Dec 2025 – Jun 2026</time></li>
-        <li><span>Third place, Amaravati Quantum Valley Hackathon</span><time>Aug 2025</time></li>
       </ul>
 
       <!-- Certificates, newest first -->
